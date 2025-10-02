@@ -1,5 +1,11 @@
 # About Me
 ---
+| terms | Reasoning | Meaning |
+|:-| :----: | ----: |
+|cry| good for the soul| Nessecary for success|
+|cry more| feeling fresh| how I feel when my screen turns red|
+|keep cryin'| just for comedic purposes| unnecesary |
+|ok that's enough| now fix the problem| you know what you need to do |
 ---
 ## Summary
 Hello, my name is Landen Shipp, and I currently study Software development at SICTC while completing my normal high school curriculum at New Tech Institute. I also enjoy playing video games whenever I have time. 
@@ -34,9 +40,10 @@ You **didn't** come into this world. You came **out** of it, like a wave from th
 [The End](https://www.youtube.com/watch?v=Kjhyyf1CB4U&list=RDKjhyyf1CB4U&start_radio=1)
 
 #### Persons of Interest
-[Alan Watts][1]
-My Dad
-![Alan Watts]()
+[Alan Watts][1]<br>
+![](https://github.com/LanAShipp/Markdown-tutorial/blob/main/MarkDownIMGs/Alan%20Watts.webp)<br>
+--- ---
+I love my Dad
 
 
 
